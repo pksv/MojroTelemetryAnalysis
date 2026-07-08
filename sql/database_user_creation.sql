@@ -12,6 +12,7 @@ GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA public TO project_u
 ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT, INSERT, UPDATE, DELETE ON TABLES TO project_user;
 
 GRANT CREATE ON SCHEMA public TO project_user;
+
 CREATE USER read_service_user WITH PASSWORD 'read';
 GRANT CONNECT ON DATABASE telemetry_bronze_db TO read_service_user;
 GRANT CONNECT ON DATABASE telemetry_silver_db TO read_service_user;
